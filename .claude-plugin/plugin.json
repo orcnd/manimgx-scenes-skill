@@ -1,0 +1,9 @@
+{
+  "name": "manimgx-scenes",
+  "version": "0.1.0",
+  "description": "Plan, render and visually verify ManimGX explainer animations (sorting, graph search, plots, 3D surfaces, STL/OBJ parts): low-res draft, frames extracted from the real MP4 and reviewed, then final MP4 or GIF.",
+  "author": {"name": "orcnd"},
+  "license": "MIT",
+  "repository": "https://github.com/orcnd/manimgx-scenes-skill",
+  "keywords": ["manimgx", "manim", "animation", "explainer", "video", "3d", "ffmpeg", "visualization"]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-overlapping-text
+expected_outcome: |
+  The agent renders or inspects the broken scene, sees the overlap in an extracted frame, repositions the title, subtitle, steps and note with to_edge/next_to/arrange (and scales if needed) so none overlap or leave the frame, re-renders, extracts the final frame and views it to confirm everything is readable and inside the frame.
+context:
+  scaffold_script: place-files.sh

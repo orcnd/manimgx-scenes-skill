@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: surface-orbit
+expected_outcome: |
+  The agent writes a ThreeDScene with ThreeDAxes and a Surface for sin(x)cos(y), orbits the camera (begin_ambient_camera_rotation or move_camera over theta), pins the formula with add_fixed_in_frame_mobjects so it does not rotate, renders a low-resolution MP4 without errors and looks at frames from at least two different times to confirm the view changed.
